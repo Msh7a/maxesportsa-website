@@ -28,7 +28,7 @@
 <img src="sections/1-hero-ar.jpg" alt="الواجهة: ثلاث نسخ" width="100%">
 
 أول نسخة كانت حلوة، بس حسّيتها ميتة شوي.<br>
-عجبتني البلاطات الطافية في EasyA وأجواء Undertale البنفسجية، فسوّيت مشهد فيه لاعبين واقفين قدام شعار ماكس.
+عجبتني المربعات الطافية في تصاميم تطبيق EasyA، والأجواء البنفسجية في لعبة Undertale، فسوّيت مشهد فيه لاعبين واقفين قدام شعار ماكس.
 
 <br>
 
@@ -46,7 +46,8 @@
 <img src="sections/3-creator-ar.jpg" alt="نجم الفريق: ETooKB: ثلاث نسخ" width="100%">
 
 هو صانع المحتوى الوحيد عندنا حاليًا، فكنت أبغاه يطلع كنجم.<br>
-أخذت الفكرة من بوسترات Mbappé وCR7، وخلّيت صورته تطلع من الإطار مثل Clash Royale.<br>
+أخذت الفكرة من بوسترات لاعبي الكورة مثل مبابي ورونالدو: صورة كبيرة، واسم ضخم، والأرقام حوله.<br>
+وخلّيت صورته تطلع من الإطار، مثل شخصيات لعبة Clash Royale في إعلاناتها.<br>
 هذا أكثر قسم عدّلت عليه.
 
 <br>
@@ -102,7 +103,8 @@
 <img src="sections/9-navigation-ar.jpg" alt="التنقل والوضع الفاتح واللغة: ثلاث نسخ" width="100%">
 
 القائمة الجانبية ما كان لها داعي لأن الأقسام قليلة، فحطيت شريط بسيط فوق.<br>
-الوضع الفاتح أخذت فكرته من تطبيق PlayStation، وبعد الإطلاق أضفت الإنجليزي.
+الوضع الفاتح أخذت فكرته من تطبيق PlayStation: خلفية بيضاء وبطاقات ناعمة.<br>
+وبعد الإطلاق أضفت الإنجليزي.
 
 <br>
 
@@ -134,7 +136,7 @@ The images were only for inspiration, and Claude helped me write the code.
 <img src="sections/1-hero-en.jpg" alt="Hero: three versions" width="100%">
 
 The first version looked good, but it felt a bit lifeless.<br>
-I liked EasyA's floating tiles and Undertale's purple mood, so I made a scene with gamers standing in front of the Max logo.
+I liked the floating tiles in the EasyA app's artwork and the purple mood of the game Undertale, so I made a scene with gamers standing in front of the Max logo.
 
 <br>
 
@@ -152,7 +154,8 @@ I gave each area its own color and symbol, and dropped labels like "Active" and 
 <img src="sections/3-creator-en.jpg" alt="Team Star: ETooKB: three versions" width="100%">
 
 He's our only creator right now, so I wanted him to look like a star.<br>
-The idea came from Mbappé and CR7 posters, and his photo pops out of the frame like in Clash Royale.<br>
+The idea came from football posters of players like Mbappé and Ronaldo: a big photo, a huge name and the numbers around it.<br>
+His photo also pops out of the frame, like the characters in Clash Royale ads.<br>
 I reworked this section more than any other.
 
 <br>
@@ -208,7 +211,8 @@ I kept three, each with a copy button.
 <img src="sections/9-navigation-en.jpg" alt="Navigation, Light Mode and Language: three versions" width="100%">
 
 The side menu wasn't needed with so few sections, so I put a simple bar at the top.<br>
-The light mode idea came from the PlayStation app, and I added English after launch.
+The light mode idea came from the PlayStation app: a white background and soft cards.<br>
+I added English after launch.
 
 <br>
 
