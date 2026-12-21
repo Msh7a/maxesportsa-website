@@ -50,16 +50,77 @@ The official website of Team Max, a Saudi esports organization
 
 التصميم والتطوير تمّ بواسطة **مشاري عبدالعزيز**، بالاعتماد على خبرتي في تصميم تجربة المستخدم والواجهة (UX/UI)، مع الاستعانة بـ **Claude** كمساعد برمجي في تنفيذ الكود وتحسينه.
 
-الموقع مرّ بثلاثة اتجاهات تصميم وسبع نسخ قبل الإطلاق. لكل قسم هدف ومرجع بصري مختلف من عالم الألعاب والرياضة والتطبيقات، أخذت منه فكرة وحدة وأعدت صياغتها بهوية ماكس البنفسجية:
+1. اخترت اتجاهًا بصريًا مبنيًا على هوية الفريق البنفسجية.
+2. طوّرت الصفحة الرئيسية على عدة نسخ، وراجعت كل قسم وعدّلته قبل اعتماده.
+3. جهّزت نسخة نشر خفيفة فيها الملفات المستخدمة فقط.
 
-- **الواجهة:** مشهد مضيء وظلال لاعبين، بإلهام من Undertale وEasyA.
-- **نجم الفريق:** بستايل بوسترات اللاعبين، مع صورة تخرج من الإطار.
-- **حضورنا خارج الشاشة:** معرض مقوّس ينسحب باليد بدل شريط صور عادي.
-- **إنجازات الموسم:** لوحة أرقام بروح شاشات الألعاب.
+<a id="stages"></a>
 
-<img src="docs/evolution.jpg" alt="تطور الصفحة الرئيسية من أول اتجاه إلى النسخة 7" width="100%">
+### مراحل التصميم
 
-**[اقرأ رحلة التصميم كاملة: كل قسم وفكرته ووش تغيّر فيه](docs/DESIGN.md#ar)**
+#### المرحلة 1: البداية
+
+<img src="docs/stages/v1.jpg" alt="Version 1.0" width="100%">
+
+قارنت ثلاثة اتجاهات: «نيون فضائي» و«بطولة فخمة» و«بث مباشر». اخترت الأول لأنه الأقرب لهوية الفريق البنفسجية، ومنه بدأ كل شيء.
+
+<br>
+
+#### المرحلة 2: دمج الإلهام
+
+<img src="docs/stages/v2.jpg" alt="Version 2.0" width="100%">
+
+جمعت مراجع من الألعاب والرياضة ودمجت أفضل ما فيها. صار لصانع المحتوى بطاقة لاعب، وتحركت صور الفعاليات في شريط مائل.
+
+<br>
+
+#### المرحلة 3: لوحة الإنجازات
+
+<img src="docs/stages/v3.jpg" alt="Version 3.0" width="100%">
+
+قائمة الإنجازات العادية تحولت إلى لوحة أرقام بحلقة تلخص الموسم. وفي نفس النسخة بسّطت التنقل، وأضفت الوضع الفاتح ونموذج «اطلب شراكة».
+
+<br>
+
+#### المرحلة 4: المعرض المقوّس
+
+<img src="docs/stages/v4.jpg" alt="Version 4.0" width="100%">
+
+الشريط المائل كان حلو، لكني كنت أبغى شيئًا أقرب للسينما. صار قوسًا ثلاثي الأبعاد ينسحب باليد، وخفيفًا على الجوال.
+
+<br>
+
+#### المرحلة 5: نجم الفريق
+
+<img src="docs/stages/v5.jpg" alt="Version 5.0" width="100%">
+
+أعدت بناء قسم ETooKB من جديد: صورته تكسر حدود الإطار، واسمه وأرقامه بحجم يليق بنجم الفريق. وأخذ كل مجال من مجالات عملنا لونه الخاص.
+
+<br>
+
+#### المرحلة 6: تهدئة الألوان
+
+<img src="docs/stages/v6.jpg" alt="Version 6.0" width="100%">
+
+الألوان كانت حلوة لكنها تتنافس مع بعض. هدّيتها عشان الأرقام هي اللي تبرز، وضبطت الوضع الفاتح، ورتبت قسم التواصل.
+
+<br>
+
+#### المرحلة 7: المشهد المضيء
+
+<img src="docs/stages/v7.jpg" alt="Version 7.0" width="100%">
+
+حسّيت الواجهة هادية زيادة، فتحولت إلى مشهد: منصة مضيئة، ورموز طافية، ولاعبين يتأملون الشعار. هذي النسخة اللي انطلق بها الموقع.
+
+<br>
+
+#### تحديث 7.1: بعد الإطلاق
+
+<img src="docs/stages/v7.1.jpg" alt="Version 7.1" width="100%">
+
+تحسينات على نفس التصميم: أضفت اللغة الإنجليزية، والتحقق من الجوال والإيميل، وخيارات شراكة أوضح.
+
+**[اقرأ فكرة كل قسم ومصدر إلهامه](docs/DESIGN.md#ar)**
 
 ### وش الجاي؟
 
@@ -119,14 +180,11 @@ As **Marketing & Partnerships Manager** at Team Max, I noticed that most esports
 
 Designed and developed by **Meshari Abdulaziz**, drawing on my UX/UI design experience, with **Claude** as a coding assistant for implementing and refining the code.
 
-The site went through three design directions and seven versions before launch. Each section has its own goal and its own visual reference from games, sports or apps. I took one idea from each and reworked it in Max's purple identity:
+1. Chose a visual direction built on the team's purple identity.
+2. Took the homepage through several versions, reviewing and adjusting each section before approving it.
+3. Prepared a light release containing only the files the site uses.
 
-- **Hero:** a glowing scene with gamer silhouettes, inspired by Undertale and EasyA.
-- **Team star:** a player-poster style, with the photo breaking out of its frame.
-- **Beyond the Screen:** a curved, draggable gallery instead of an ordinary photo strip.
-- **Season achievements:** a numbers dashboard in the spirit of game screens.
-
-**[Read the full design journey: each section, its idea and what changed](docs/DESIGN.md#en)**
+**[See the design stages in pictures, from version 1.0 to 7.1](docs/DESIGN.md#en)**
 
 ### What's next
 

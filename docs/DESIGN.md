@@ -2,8 +2,6 @@
 
 [العربية](#ar) · [English](#en) · [README](../README.md)
 
-<img src="evolution.jpg" alt="Four stages of the homepage, from the first direction to version 7" width="100%">
-
 ---
 
 <a id="ar"></a>
@@ -25,16 +23,7 @@
 
 ### المراحل
 
-| المرحلة | وش صار فيها |
-| :--- | :--- |
-| **الاتجاهات** | قارنت ثلاثة اتجاهات: «نيون فضائي» و«بطولة فخمة» و«بث مباشر»، واعتمدت الأول لأنه الأقرب لهوية الفريق |
-| **النسخة 2** | دمجت أول مجموعة مراجع في الصفحة الرئيسية |
-| **النسخة 3** | بسّطت التنقل، وأضفت الوضع الفاتح، ونموذج «اطلب شراكة»، ولوحة إنجازات جديدة |
-| **النسخة 4** | حوّلت قسم صانع المحتوى لبوستر لاعب، وبدّلت شريط الصور بمعرض مقوّس |
-| **النسخة 5** | أعدت بناء «نجم الفريق»، وأعطيت كل مجال لونه، وصار شريط المحطات ينسحب بالإصبع |
-| **النسخة 6** | هدّيت ألوان الإنجازات، وضبطت الوضع الفاتح، ورتبت قسم التواصل |
-| **النسخة 7** | بنيت مشهد الواجهة المضيء، ثم أطلقت الموقع |
-| **بعد الإطلاق** | أضفت اللغة الإنجليزية، وتحقق الجوال والإيميل، وخيارات شراكة أوضح |
+**[شاهد المراحل بالصور من النسخة 1.0 إلى 7.1](../README.md#stages)**
 
 ### كل قسم وفكرته
 
@@ -126,16 +115,67 @@ The references were inspiration only, and none of their images are used on the s
 
 ### Stages
 
-| Stage | What happened |
-| :--- | :--- |
-| **Directions** | Compared three directions, Neon Space, Premium Tournament and Live Broadcast, and chose the first as the closest to the team's identity |
-| **Version 2** | Brought the first set of references into the homepage |
-| **Version 3** | Simplified navigation and added light mode, the partnership form and a new achievements dashboard |
-| **Version 4** | Turned the creator section into a player poster and replaced the photo strip with a curved gallery |
-| **Version 5** | Rebuilt the team star section, gave each area its own color and made the milestones draggable |
-| **Version 6** | Calmed the achievement colors, tuned light mode and reorganized the contact section |
-| **Version 7** | Built the glowing hero scene, then launched |
-| **After launch** | Added English, phone and email validation, and clearer partnership options |
+#### Stage 1: The starting point
+
+<img src="stages/v1.jpg" alt="Version 1.0" width="100%">
+
+I compared three directions: Neon Space, Premium Tournament and Live Broadcast. I chose the first because it was closest to the team's purple identity, and everything grew from there.
+
+<br>
+
+#### Stage 2: Bringing in the references
+
+<img src="stages/v2.jpg" alt="Version 2.0" width="100%">
+
+I collected references from games and sports and combined the best of them. The creator got a player card, and event photos moved along a tilted strip.
+
+<br>
+
+#### Stage 3: The dashboard
+
+<img src="stages/v3.jpg" alt="Version 3.0" width="100%">
+
+A plain achievements list became a numbers dashboard with a ring that sums up the season. This version also simplified navigation and added light mode and the partnership form.
+
+<br>
+
+#### Stage 4: The curved gallery
+
+<img src="stages/v4.jpg" alt="Version 4.0" width="100%">
+
+The tilted strip looked good, but I wanted something closer to cinema. It became a curved 3D gallery you can drag, and it stays light on mobile.
+
+<br>
+
+#### Stage 5: The team star
+
+<img src="stages/v5.jpg" alt="Version 5.0" width="100%">
+
+I rebuilt ETooKB's section from scratch: the photo breaks out of its frame, with a name and numbers sized for the star of the team. Each area of work also got its own color.
+
+<br>
+
+#### Stage 6: Calm colors
+
+<img src="stages/v6.jpg" alt="Version 6.0" width="100%">
+
+The colors looked good but competed with each other. I calmed them so the numbers stand out, tuned light mode and reorganized the contact section.
+
+<br>
+
+#### Stage 7: The glowing stage
+
+<img src="stages/v7.jpg" alt="Version 7.0" width="100%">
+
+The hero felt too quiet, so it became a scene: a glowing platform, floating icons and gamers looking up at the logo. This is the version the site launched with.
+
+<br>
+
+#### Update 7.1: After launch
+
+<img src="stages/v7.1.jpg" alt="Version 7.1" width="100%">
+
+Improvements on the same design: I added English, phone and email validation, and clearer partnership options.
 
 ### Each section and its idea
 
