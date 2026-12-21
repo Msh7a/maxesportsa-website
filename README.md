@@ -29,7 +29,7 @@ The official website of Team Max, a Saudi esports organization
 
 ### ليش بنيته؟
 
-بصفتي **مدير التسويق والشراكات** في Team Max، لاحظت أن أغلب فرق وقنوات الإيسبورت في السعودية ما عندها موقع رسمي. بنيت هذا الموقع عشان نتميّز عن المنافسين، ولما نطلب رعاية أو شراكة تكون عندنا واجهة احترافية تبرز أرقامنا وإنجازاتنا وترفع قيمة العقود والرعايات.
+بصفتي **مدير التسويق والشراكات** في Team Max، لاحظت أن أغلب فرق وقنوات الإيسبورت في السعودية ما عندها موقع رسمي. بنيت هذا الموقع عشان نتميّز عن المنافسين، ولما نطلب رعاية أو شراكة تكون عندنا واجهة احترافية تبرز أرقامنا وإنجازاتنا.
 
 ### وش يقدر يسوي الزائر؟
 
@@ -159,7 +159,7 @@ A website that presents Team Max, its areas of work, its featured creator and it
 
 ### Why I built it
 
-As **Marketing & Partnerships Manager** at Team Max, I noticed that most esports teams and channels in Saudi Arabia have no official website. I built this one to set us apart from competitors, and to give us a professional front when we approach companies: one that highlights our numbers and achievements and raises the value of our contracts and sponsorships.
+As **Marketing & Partnerships Manager** at Team Max, I noticed that most esports teams and channels in Saudi Arabia have no official website. I built this one to set us apart from competitors, and to give us a professional front when we approach companies: one that highlights our numbers and achievements.
 
 ### What visitors can do
 
