@@ -1,0 +1,62 @@
+# ===== Secrets & credentials =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+config.local.php
+.htpasswd
+auth.json
+
+# ===== Backups, archives & databases =====
+*.zip
+*.tar
+*.gz
+*.tgz
+*.rar
+*.7z
+*.bak
+*.backup
+*.old
+*.orig
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+backup*/
+maxesportsa-original/
+
+# ===== Logs & temporary files =====
+*.log
+logs/
+error_log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+tmp/
+temp/
+.cache/
+
+# ===== Dependencies & build output =====
+node_modules/
+vendor/
+dist/
+.astro/
+
+# ===== Editors, OS & local tools =====
+.vscode/
+.idea/
+.claude/
+CLAUDE.local.md
+.DS_Store
+Thumbs.db
+desktop.ini
