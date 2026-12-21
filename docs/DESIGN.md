@@ -29,12 +29,20 @@
 
 #### 1. الواجهة: «طموح يتجاوز المنافسة»
 
+<img src="sections/1-hero-ar.jpg" alt="الواجهة: «طموح يتجاوز المنافسة»: ثلاث نسخ" width="100%">
+
+شعار وعنوان على خلفية هادية، ثم بطاقات أرقام وصور، ثم مشهد كامل مضيء.
+
 - **الهدف:** انطباع قوي من أول ثانية، ومشهد حي بدل خلفية هادية.
 - **الإلهام:** أجواء Undertale البنفسجية، ثم البلاطات الطافية والشخصيات اللي تتأمل المشهد في EasyA، وتوزيع البطاقات في TrendZone.
 - **النتيجة:** منصة مضيئة يتوسطها شعار ماكس، وحولها رموز مجالاتنا ومنصاتنا، وظلال لاعبين ينظرون لها.
 - **وش تغيّر:** شلت مربعين نصيين لأنهم يطوّلون الصفحة بدون فايدة، ووسّعت المسافة بين سطور العنوان عشان ينقرأ.
 
 #### 2. مجالات عملنا
+
+<img src="sections/2-areas-ar.jpg" alt="مجالات عملنا: ثلاث نسخ" width="100%">
+
+خمسة مربعات متشابهة، ثم بطاقة رئيسية تقود الباقي، ثم لون ورمز لكل مجال.
 
 - **الهدف:** الزائر يفهم المجالات الخمسة بنظرة سريعة، ويحس إن لكل مجال شخصيته.
 - **الإلهام:** ترتيب بطاقات Esports Live Scores، والكبسولات الملونة في K24 Premier League.
@@ -43,14 +51,20 @@
 
 #### 3. نجم الفريق: ETooKB
 
+<img src="sections/3-creator-ar.jpg" alt="نجم الفريق: ETooKB: ثلاث نسخ" width="100%">
+
+بطاقة تعريف بسيطة، ثم بطاقة لاعب، ثم صورة تكسر الإطار.
+
 - **الهدف:** يظهر كبطل للفريق، مو كبطاقة عادية.
 - **الإلهام:** بطاقات اللاعبين (Revolta وColdzera)، وبوسترات Mbappé وLucas Moretti وCR7، وكسر الإطار في Clash Royale.
 - **النتيجة:** صورته تخرج من حدود الإطار، واسمه ضخم، وأرقامه في مربعات واضحة.
 - **وش تغيّر:** هذا أكثر قسم انعاد بناؤه، من بطاقة بسيطة إلى بوستر ثم إلى الشكل النهائي.
 
-<img src="creator-evolution.jpg" alt="تطور قسم صانع المحتوى" width="100%">
-
 #### 4. حضورنا خارج الشاشة
+
+<img src="sections/4-gallery-ar.jpg" alt="حضورنا خارج الشاشة: ثلاث نسخ" width="100%">
+
+شبكة صور ثابتة، ثم شريط مائل متحرك، ثم قوس ثلاثي الأبعاد.
 
 - **الهدف:** عرض الجمهور والفعاليات بشكل سينمائي وتفاعلي.
 - **الإلهام:** بدأ كشريط صور مائل بروح Nintendo Switch، ثم معرض مقوّس ثلاثي الأبعاد من قالب Framer.
@@ -59,6 +73,10 @@
 
 #### 5. إنجازات الموسم
 
+<img src="sections/5-achievements-ar.jpg" alt="إنجازات الموسم: ثلاث نسخ" width="100%">
+
+قائمة عادية، ثم لوحة ألوانها قوية، ثم نفس اللوحة بألوان أهدأ.
+
 - **الهدف:** الأرقام تنقرأ بسرعة وتقنع الراعي.
 - **الإلهام:** العدّاد الدائري في Game Dashboard، وتوزيع بطاقات PokerHouse، والحواف المضيئة في Premium pack.
 - **النتيجة:** حلقة لملخص الموسم، وبطاقات إنجازات، وشريط محطات ينسحب.
@@ -66,23 +84,42 @@
 
 #### 6. شركاء النجاح
 
+<img src="sections/6-partners-ar.jpg" alt="شركاء النجاح: ثلاث نسخ" width="100%">
+
+أسماء فقط، ثم علامات شفافة خلف كل اسم، وثبت التصميم على كذا.
+
 - **الهدف:** إبراز الشركاء بفخامة وبدون زحمة.
+- **الإلهام:** فكرتي الخاصة، عشان تعطي البطاقات عمق بدون عناصر زيادة.
 - **النتيجة:** اسم كل شريك يظهر كعلامة شفافة داخل بطاقته، ويتفاعل مع الماوس.
+- **وش تغيّر:** كانت نصوص فقط، ثم أخذت العلامة الشفافة وحركة الماوس.
 
 #### 7. اطلب شراكة
 
+<img src="sections/7-partnership-ar.jpg" alt="اطلب شراكة: ثلاث نسخ" width="100%">
+
+نموذج بسيط، ثم مؤشر يبيّن اكتمال الطلب، ثم حقل لاختيار صانع المحتوى.
+
 - **الهدف:** أهم إجراء في الموقع، وأقصر طريق بين الشركة وفريق الشراكات.
+- **الإلهام:** ملاحظات الفريق المباشرة.
 - **النتيجة:** نموذج واحد يفتح من كل أزرار الشراكة، فيه مؤشر تقدم وتحقق من البيانات ورسالة نجاح واضحة، ويرسل بالبريد أو واتساب.
 - **وش تغيّر:** حدّثت أنواع الشراكة بناءً على ملاحظات الفريق، وأضفت حقل اختيار صانع المحتوى.
 
 #### 8. التواصل والتذييل
 
+<img src="sections/8-contact-ar.jpg" alt="التواصل والتذييل: ثلاث نسخ" width="100%">
+
+سطر واحد تحت، ثم ثمانية إيميلات، ثم ثلاثة إيميلات مرتبة ورقم واضح.
+
 - **الهدف:** العميل يلقى الجهة الصحيحة بدون حيرة.
 - **الإلهام:** ترتيب الأعمدة في NEXPLAY.
-- **النتيجة:** ثلاثة إيميلات ورقم التواصل، ومع كل واحد زر نسخ.
+- **النتيجة:** ثلاثة إيميلات مع كل واحد زر نسخ، ورقم التواصل بزر اتصال وزر واتساب.
 - **وش تغيّر:** كانت ثمانية إيميلات، واختصرتها لأن كثرتها تشتت.
 
 #### 9. التنقل والوضع الفاتح واللغة
+
+<img src="sections/9-navigation-ar.jpg" alt="التنقل والوضع الفاتح واللغة: ثلاث نسخ" width="100%">
+
+وضع داكن بقائمة جانبية، ثم شريط بسيط ووضع فاتح، ثم موقع كامل بالإنجليزي.
 
 - **التنقل:** بدّلت القائمة الجانبية بشريط بسيط يحدد القسم الحالي، وأي صفحة ما جهزت عليها «قريباً» بدل رابط فاضي.
 - **الوضع الفاتح:** مستلهم من نظافة تطبيق PlayStation.
@@ -115,81 +152,107 @@ The references were inspiration only, and none of their images are used on the s
 
 ### Stages
 
-#### Stage 1: The starting point
-
-<img src="stages/v1.jpg" alt="Version 1.0" width="100%">
-
-I compared three directions: Neon Space, Premium Tournament and Live Broadcast. I chose the first because it was closest to the team's purple identity, and everything grew from there.
-
-<br>
-
-#### Stage 2: Bringing in the references
-
-<img src="stages/v2.jpg" alt="Version 2.0" width="100%">
-
-I collected references from games and sports and combined the best of them. The creator got a player card, and event photos moved along a tilted strip.
-
-<br>
-
-#### Stage 3: The dashboard
-
-<img src="stages/v3.jpg" alt="Version 3.0" width="100%">
-
-A plain achievements list became a numbers dashboard with a ring that sums up the season. This version also simplified navigation and added light mode and the partnership form.
-
-<br>
-
-#### Stage 4: The curved gallery
-
-<img src="stages/v4.jpg" alt="Version 4.0" width="100%">
-
-The tilted strip looked good, but I wanted something closer to cinema. It became a curved 3D gallery you can drag, and it stays light on mobile.
-
-<br>
-
-#### Stage 5: The team star
-
-<img src="stages/v5.jpg" alt="Version 5.0" width="100%">
-
-I rebuilt ETooKB's section from scratch: the photo breaks out of its frame, with a name and numbers sized for the star of the team. Each area of work also got its own color.
-
-<br>
-
-#### Stage 6: Calm colors
-
-<img src="stages/v6.jpg" alt="Version 6.0" width="100%">
-
-The colors looked good but competed with each other. I calmed them so the numbers stand out, tuned light mode and reorganized the contact section.
-
-<br>
-
-#### Stage 7: The glowing stage
-
-<img src="stages/v7.jpg" alt="Version 7.0" width="100%">
-
-The hero felt too quiet, so it became a scene: a glowing platform, floating icons and gamers looking up at the logo. This is the version the site launched with.
-
-<br>
-
-#### Update 7.1: After launch
-
-<img src="stages/v7.1.jpg" alt="Version 7.1" width="100%">
-
-Improvements on the same design: I added English, phone and email validation, and clearer partnership options.
+**[See the stages in pictures, from version 1.0 to 7.1](../README.md#stages-en)**
 
 ### Each section and its idea
 
-| Section | What I wanted | Inspiration | What changed along the way |
-| :--- | :--- | :--- | :--- |
-| **Hero** | A strong first second and a living scene | Undertale's purple mood, EasyA's floating tiles and onlookers, TrendZone's card layout | Removed two text boxes and opened up the headline spacing |
-| **What We Do** | Five areas understood at a glance, each with its own character | Esports Live Scores cards, K24 Premier League pills | Removed status badges that added noise |
-| **Team Star: ETooKB** | A hero of the team, not an ordinary card | Revolta and Coldzera player cards, Mbappé, Lucas Moretti and CR7 posters, Clash Royale's pop-out effect | The most rebuilt section: simple card, then poster, then the final layout |
-| **Beyond the Screen** | A cinematic, interactive view of crowds and events | A tilted strip in the spirit of Nintendo Switch, then a curved 3D gallery from a Framer template | Compared the arc with photos hung on a rope (ASTRO) and chose the arc |
-| **Season Achievements** | Numbers that read fast and convince a sponsor | Game Dashboard's ring gauge, PokerHouse's card layout, Premium pack's glowing edges | Went from a plain list to a dashboard, then recolored for both modes |
-| **Partners** | Partners shown with weight and no clutter | My own idea: each name as a faint watermark | Added a hover effect |
-| **Partnership form** | The shortest path from a company to the partnerships team | Direct feedback from the team | One form for every partnership button, with progress, validation and a success screen |
-| **Contact and footer** | The right contact without confusion | NEXPLAY's clear columns | Cut eight emails down to three, each with a copy button |
-| **Navigation and modes** | Simple movement and a comfortable light mode | The clean look of the PlayStation App | Replaced the side menu with a bar that tracks the current section |
+#### 1. Hero: "Ambition Beyond Competition"
+
+<img src="sections/1-hero-en.jpg" alt="Hero: Ambition Beyond Competition: three versions" width="100%">
+
+A logo and headline on a quiet background, then number and photo cards, then a full glowing scene.
+
+- **Goal:** a strong first second, and a living scene instead of a quiet background.
+- **Inspiration:** Undertale's purple mood, then EasyA's floating tiles and onlookers, and TrendZone's card layout.
+- **Result:** a glowing platform with the Max logo at its center, icons of our areas and platforms around it, and gamer silhouettes looking up at it.
+- **What changed:** I removed two text boxes that made the page longer for no benefit, and opened up the headline spacing so it reads clearly.
+
+#### 2. What We Do
+
+<img src="sections/2-areas-en.jpg" alt="What We Do: three versions" width="100%">
+
+Five similar boxes, then one lead card, then a color and symbol for each area.
+
+- **Goal:** visitors understand the five areas at a glance, and each one has its own character.
+- **Inspiration:** the tidy cards of Esports Live Scores and the colored pills of K24 Premier League.
+- **Result:** each area has its own color and a faint symbol in the background, while purple still leads.
+- **What changed:** I removed badges such as "Active" and "Available to book" because they were just noise.
+
+#### 3. Team Star: ETooKB
+
+<img src="sections/3-creator-en.jpg" alt="Team Star: ETooKB: three versions" width="100%">
+
+A simple profile card, then a player card, then a photo that breaks the frame.
+
+- **Goal:** he appears as a hero of the team, not as an ordinary card.
+- **Inspiration:** player cards (Revolta and Coldzera), Mbappé, Lucas Moretti and CR7 posters, and Clash Royale's pop-out effect.
+- **Result:** the photo rises out of its frame, the name is huge and the numbers sit in clear tiles.
+- **What changed:** this is the most rebuilt section: a simple card, then a poster, then the final layout.
+
+#### 4. Beyond the Screen
+
+<img src="sections/4-gallery-en.jpg" alt="Beyond the Screen: three versions" width="100%">
+
+A fixed photo grid, then a moving tilted strip, then a curved 3D gallery.
+
+- **Goal:** a cinematic, interactive view of our crowds and events.
+- **Inspiration:** it began as a tilted photo strip in the spirit of Nintendo Switch, then became a curved 3D gallery inspired by a Framer template.
+- **Result:** an arc of photos you can drag with a mouse or finger. It slows down on hover without stopping.
+- **What changed:** I compared the arc with photos hung on a rope (ASTRO), and chose the arc.
+
+#### 5. Season Achievements
+
+<img src="sections/5-achievements-en.jpg" alt="Season Achievements: three versions" width="100%">
+
+A plain list, then a dashboard with loud colors, then the same dashboard in calmer ones.
+
+- **Goal:** numbers that read quickly and convince a sponsor.
+- **Inspiration:** Game Dashboard's ring gauge, PokerHouse's card layout and Premium pack's glowing edges.
+- **Result:** a ring that sums up the season, achievement cards and a draggable milestone strip.
+- **What changed:** it started as a plain list. Later its colors clashed in light mode, so I tuned them for both modes.
+
+#### 6. Partners
+
+<img src="sections/6-partners-en.jpg" alt="Partners: three versions" width="100%">
+
+Names only, then a faint watermark behind each name, and the design stayed that way.
+
+- **Goal:** present partners with weight and without clutter.
+- **Inspiration:** my own idea, to give the cards depth without adding elements.
+- **Result:** each partner's name appears as a faint watermark inside its card and responds to the mouse.
+- **What changed:** the cards were text only, then gained the watermark and the hover effect.
+
+#### 7. Partner With Us
+
+<img src="sections/7-partnership-en.jpg" alt="Partner With Us: three versions" width="100%">
+
+A simple form, then a progress indicator, then a field for choosing a creator.
+
+- **Goal:** the site's most important action, and the shortest path from a company to the partnerships team.
+- **Inspiration:** direct feedback from the team.
+- **Result:** one form that opens from every partnership button, with progress, validation and a clear success message, sent by email or WhatsApp.
+- **What changed:** I updated the partnership types based on the team's feedback and added the creator field.
+
+#### 8. Contact and Footer
+
+<img src="sections/8-contact-en.jpg" alt="Contact and Footer: three versions" width="100%">
+
+A single line at the bottom, then eight emails, then three organized emails and a clear phone number.
+
+- **Goal:** clients find the right contact without confusion.
+- **Inspiration:** NEXPLAY's clear columns.
+- **Result:** three emails, each with a copy button, and a phone number with call and WhatsApp buttons.
+- **What changed:** there were eight emails, and I cut them down because so many were distracting.
+
+#### 9. Navigation, Light Mode and Language
+
+<img src="sections/9-navigation-en.jpg" alt="Navigation, Light Mode and Language: three versions" width="100%">
+
+Dark mode with a side menu, then a simple bar and light mode, then the whole site in English.
+
+- **Navigation:** I replaced the side menu with a simple bar that tracks the current section. Pages that are not ready say "Soon" instead of linking nowhere.
+- **Light mode:** inspired by the clean look of the PlayStation App.
+- **Language:** English is more than a translation: the page direction, arrows and gallery flip with it.
 
 ### Principles I kept
 

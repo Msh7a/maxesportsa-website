@@ -184,7 +184,73 @@ Designed and developed by **Meshari Abdulaziz**, drawing on my UX/UI design expe
 2. Took the homepage through several versions, reviewing and adjusting each section before approving it.
 3. Prepared a light release containing only the files the site uses.
 
-**[See the design stages in pictures, from version 1.0 to 7.1](docs/DESIGN.md#en)**
+<a id="stages-en"></a>
+
+### Design stages
+
+#### Stage 1: The starting point
+
+<img src="docs/stages/v1.jpg" alt="Version 1.0" width="100%">
+
+I compared three directions: Neon Space, Premium Tournament and Live Broadcast. I chose the first because it was closest to the team's purple identity, and everything grew from there.
+
+<br>
+
+#### Stage 2: Bringing in the references
+
+<img src="docs/stages/v2.jpg" alt="Version 2.0" width="100%">
+
+I collected references from games and sports and combined the best of them. The creator got a player card, and event photos moved along a tilted strip.
+
+<br>
+
+#### Stage 3: The dashboard
+
+<img src="docs/stages/v3.jpg" alt="Version 3.0" width="100%">
+
+A plain achievements list became a numbers dashboard with a ring that sums up the season. This version also simplified navigation and added light mode and the partnership form.
+
+<br>
+
+#### Stage 4: The curved gallery
+
+<img src="docs/stages/v4.jpg" alt="Version 4.0" width="100%">
+
+The tilted strip looked good, but I wanted something closer to cinema. It became a curved 3D gallery you can drag, and it stays light on mobile.
+
+<br>
+
+#### Stage 5: The team star
+
+<img src="docs/stages/v5.jpg" alt="Version 5.0" width="100%">
+
+I rebuilt ETooKB's section from scratch: the photo breaks out of its frame, with a name and numbers sized for the star of the team. Each area of work also got its own color.
+
+<br>
+
+#### Stage 6: Calm colors
+
+<img src="docs/stages/v6.jpg" alt="Version 6.0" width="100%">
+
+The colors looked good but competed with each other. I calmed them so the numbers stand out, tuned light mode and reorganized the contact section.
+
+<br>
+
+#### Stage 7: The glowing stage
+
+<img src="docs/stages/v7.jpg" alt="Version 7.0" width="100%">
+
+The hero felt too quiet, so it became a scene: a glowing platform, floating icons and gamers looking up at the logo. This is the version the site launched with.
+
+<br>
+
+#### Update 7.1: After launch
+
+<img src="docs/stages/v7.1.jpg" alt="Version 7.1" width="100%">
+
+Improvements on the same design: I added English, phone and email validation, and clearer partnership options.
+
+**[Read each section's idea and inspiration](docs/DESIGN.md#en)**
 
 ### What's next
 
